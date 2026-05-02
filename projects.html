@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — ALONA Software</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="icon" type="image/png" href="favicon.ico">
+  <style>
+    .project-img-placeholder {
+      width:100%; height:100%;
+      display:flex; align-items:center; justify-content:center;
+      font-size:2.5rem; font-weight:700;
+      font-family:'Syne',sans-serif;
+      transition: transform 0.6s cubic-bezier(0.4,0,0.2,1);
+      flex-direction:column; gap:0.5rem; color:rgba(0,0,0,0.3);
+    }
+    .project-img-placeholder i { font-size:2.5rem; }
+    .project-img-placeholder span { font-size:0.72rem; font-weight:600; letter-spacing:0.05em; }
+    .project-card:hover .project-img-placeholder { transform:scale(1.04); }
+  </style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-inner">
+    <div class="loader-logo">ALONA</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+</div>
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="nav-logo-text">ALONA</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:0.75rem;">
+      <button class="theme-toggle" title="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+<div class="page-hero">
+  <div class="page-hero-content">
+    <div class="section-tag" style="margin:0 auto 1rem;"><i class="fas fa-briefcase"></i> Portfolio</div>
+    <h1 class="section-title">Our <span>Projects</span></h1>
+    <p class="section-sub" style="margin:0 auto;">A showcase of digital products we've designed and built for clients across industries.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Projects</span></div>
+  </div>
+</div>
+<section>
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="software">Software</button>
+      <button class="filter-btn" data-filter="ui">UI/UX</button>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal reveal-delay-1" data-cat="web">
+        <div class="project-img-static">
+          <img src="Travel-Website-Design-Tour-Radar.jpg" alt="ShopEase E-Commerce Platform" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#ede9fe,#c7d2fe);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">Web Development</div>
+          <div class="project-title">Travel Website</div>
+          <div class="project-desc">Full-stack Travel Website platform with product management, cart, a fashion brand.</div>
+        </div>
+      </div>
+
+      <!-- <div class="project-card reveal reveal-delay-2" data-cat="software">
+        <div class="project-img-static">
+          <img src="project2.png" alt="StockPro Inventory System" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#fef3c7,#fde68a);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">Software Development</div>
+          <div class="project-title">StockPro Inventory System</div>
+          <div class="project-desc">Advanced inventory management software for a wholesale distributor managing 10,000+ SKUs across 5 branches.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-3" data-cat="ui">
+        <div class="project-img-static">
+          <img src="project3.png" alt="FinTrack Dashboard" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#d1fae5,#a7f3d0);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">UI/UX Design</div>
+          <div class="project-title">FinTrack Dashboard Redesign</div>
+          <div class="project-desc">Complete UX overhaul of a financial analytics dashboard, improving user task completion rate by 65%.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-1" data-cat="software">
+        <div class="project-img-static">
+          <img src="project4.png" alt="MedConnect Hospital System" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">System Development</div>
+          <div class="project-title">MedConnect Hospital System</div>
+          <div class="project-desc">Comprehensive hospital management platform covering patient records, appointments, billing, and lab reports.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-2" data-cat="web">
+        <div class="project-img-static">
+          <img src="project5.png" alt="FoodHub Restaurant Portal" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#e0e7ff,#bfdbfe);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">Web Development</div>
+          <div class="project-title">FoodHub Restaurant Portal</div>
+          <div class="project-desc">Online ordering system with real-time kitchen display, table management, and delivery tracking for a restaurant chain.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-3" data-cat="software">
+        <div class="project-img-static">
+          <img src="project6.png" alt="RetailSync POS" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#f3e8ff,#e9d5ff);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">POS System</div>
+          <div class="project-title">RetailSync POS</div>
+          <div class="project-desc">Multi-branch POS system deployed across 12 retail outlets with centralized reporting and real-time sync.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-1" data-cat="ui">
+        <div class="project-img-static">
+          <img src="project7.png" alt="TaskFlow Mobile App" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#cffafe,#a5f3fc);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">UI/UX Design</div>
+          <div class="project-title">TaskFlow Mobile App Design</div>
+          <div class="project-desc">End-to-end UI design for a productivity app — wireframes, component library, and prototype for handoff.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-2" data-cat="web">
+        <div class="project-img-static">
+          <img src="project8.png" alt="EduPath Learning Platform" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#fef9c3,#fde68a);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">Web Development</div>
+          <div class="project-title">EduPath Learning Platform</div>
+          <div class="project-desc">Online learning management system with course builder, live classes, quizzes, and student progress tracking.</div>
+        </div>
+      </div> -->
+
+      <!-- <div class="project-card reveal reveal-delay-3" data-cat="software">
+        <div class="project-img-static">
+          <img src="project9.png" alt="HRCore Payroll System" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="project-img-fallback" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe);width:100%;height:100%;position:absolute;inset:0;display:none;"></div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-cat">System Development</div>
+          <div class="project-title">HRCore Payroll System</div>
+          <div class="project-desc">HR and payroll management system for a 200-employee company with automated EPF/ETF, leave, and OT calculations.</div>
+        </div>
+      </div> -->
+
+    </div>
+  </div>
+</section>
+<section style="padding:60px 2rem; background:var(--gray-50);">
+  <div class="container text-center reveal">
+    <h2 class="section-title">Have a Project <span>In Mind?</span></h2>
+    <p class="section-sub" style="margin:0 auto 2rem;">We'd love to add your project to our portfolio. Let's build something great together.</p>
+    <a href="contact.html" class="btn btn-primary"><i class="fas fa-rocket"></i> Start Your Project</a>
+  </div>
+</section>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" style="text-decoration:none; margin-bottom:1rem; display:inline-block;">
+          <span style="font-family:'Syne',sans-serif; font-size:1.5rem; font-weight:800; color:white;">ALONA</span>
+        </a>
+        <p class="footer-desc">We design and develop world-class digital products for ambitious businesses. Your vision, our expertise.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social"><i class="fab fa-github"></i></a>
+          <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Services</h4><ul class="footer-links"><li><a href="services.html">Web Development</a></li><li><a href="services.html">Software Dev</a></li><li><a href="services.html">POS Systems</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">System Dev</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul class="footer-links"><li><a href="mailto:hello@alonasoft.com">alona@gmail.com</a></li><li><a href="tel:+94 76 078 5715">+94 76 078 5715</a></li><li><a href="#">Matara, Sri Lanka</a></li><li><a href="#">Mon–Fri, 9am–6pm</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ALONA Software. All rights reserved.</span>
+      <span>Made with <span style="color:#ef4444">♥</span> in Sri Lanka</span>
+    </div>
+  </div>
+</footer>
+<button class="whatsapp-float" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></button>
+<button class="scroll-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+<button class="chat-float-btn" title="ALONA AI Assistant"><i class="fas fa-robot"></i></button>
+<div class="chatbot-window">
+  <div class="chat-header">
+    <div class="chat-header-info">
+      <div class="chat-avatar"><i class="fas fa-robot" style="font-size:1rem;"></i></div>
+      <div><div class="chat-header-name">ALONA AI</div><div class="chat-header-status">Online</div></div>
+    </div>
+    <button class="chat-close"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="chat-messages">
+    <div class="chat-msg bot">👋 Impressed by our work? Let's build yours! Ask me anything.</div>
+  </div>
+  <div class="chat-input-row">
+    <textarea class="chat-input" placeholder="Type a message..." rows="1"></textarea>
+    <button class="chat-send"><i class="fas fa-paper-plane"></i></button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
